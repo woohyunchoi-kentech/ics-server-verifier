@@ -1,0 +1,40 @@
+{
+  "commitment": "0344a159697dd765730cc9a3d8401f0130b4b2d71a120c3ffc11c1d6e151288df5",
+  "proof": {
+    "A": "0368f80f288e58e1e42127c928ae9e5ca4ef9bc70ad754d5373fa6832d3d17b4fc",
+    "S": "02cc2b44dae7da3e24d9e228dc36efbdbd6c16fb7a527013d8f3dbc2edefcd68ac",
+    "T1": "03814b852f2ff6d828e7a3f83eabc357ac2090c4ed162199c997a3ad4b04bb4b52",
+    "T2": "03eac7594fd693d586f1de7c58ee630e71129cf650b0e0516daaf959f615ca408c",
+    "tau_x": "4E39E1D47109002B867178C233D75A20A7426E9523DD10B7D9507E0CAAD13662",
+    "mu": "EDEDF169E5BD4FD271BAEE1DF49645DF866B05ADC7545CE0A6C2019F100D105A",
+    "t": "8F95FC8E9D3BC1FCD5087D7D310C22814654AD2BF6136BA4B86C7500DEEAC7DC",
+    "inner_product_proof": {
+      "L": [
+        "0231f8fe64748dda6e5be71bd1cdbef82b62f70cb912ae7d9a28f5d226a0623789",
+        "0272d7620c1f0ce751bdd89b967ca51bdba17fa3a7ab6a7595f1dd641416b0a9d6",
+        "0399e926dc3aa0fd977cb756d34945edecf8a16f4197d788642a43a39d36e9282f",
+        "031b40e298a21f58efbe5c8c4179edda424f6ce5cbba9c17c190fecb075e06fe6f",
+        "03ebbb7dd38548bebcefd89d17daa83355278d8939bfbc6e96f1f2e04c4b5b935a"
+      ],
+      "R": [
+        "03c9d43ab36b23b6a698b190bd04cb750e38771868ba6fdbae6ab9f0d29a1e566b",
+        "030c431b9a31f3ac306ddad9947897c5c23218e71d0777731144af57dbe8e495c1",
+        "03893367e9bfb931397734e7b5e2f3755c09cd0606176c309d7efbb90407c33256",
+        "0396c1daaea92267ad0bf94f89e36ee75b4ea95addd878b58d5c3c77039c7f529b",
+        "02347799a08c0f30d23466328c19167a55e11390a89b9b2e33f92ba531dabf7e5e"
+      ],
+      "a": "D1A962DBFEE25410B62389D6CB118E9FA40FCB012A7DBEE75003B5DBDCF29437",
+      "b": "6F6ADFC5C2C251B0A45FD2F4DB8E20E0A927AE0E06769C5155D5CAADBED6F039"
+    }
+  },
+  "range": [0, 4294967295],
+  "range_min": 0,
+  "range_max": 4294967295,
+  "metadata": {
+    "sensor_id": "historical_success_proof",
+    "timestamp": 1693764944,
+    "sensor_value_committed": 25.0,
+    "location": "past_successful_case",
+    "equation_status": "left_equals_right_TRUE_CONFIRMED"
+  }
+}

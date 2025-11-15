@@ -1,0 +1,140 @@
+/**
+ * SensorTable 스타일
+ */
+
+.sensor-table-container {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.sensor-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sensor-table-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
+
+.btn-refresh {
+  background-color: #4caf50;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-refresh:hover {
+  background-color: #45a049;
+}
+
+.sensor-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 16px;
+}
+
+.sensor-table thead {
+  background-color: #f5f5f5;
+}
+
+.sensor-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.sensor-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.sensor-table tbody tr:hover {
+  background-color: #fafafa;
+}
+
+.sensor-id {
+  font-weight: 600;
+  color: #1976d2;
+}
+
+.scaled-value {
+  font-family: 'Courier New', monospace;
+  color: #333;
+}
+
+.nonce {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  color: #666;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge.success {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.badge.error {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.btn-reveal {
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-reveal:hover:not(:disabled) {
+  background-color: #f57c00;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.btn-reveal:disabled {
+  background-color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+.text-center {
+  text-align: center;
+  color: #999;
+  padding: 32px !important;
+}
+
+.permission-notice {
+  background-color: #e3f2fd;
+  color: #1565c0;
+  padding: 12px 16px;
+  border-radius: 4px;
+  border-left: 4px solid #1976d2;
+  font-size: 14px;
+}

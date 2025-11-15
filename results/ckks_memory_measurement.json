@@ -1,0 +1,151 @@
+{
+  "summary": {
+    "baseline_mb": 24.21875,
+    "max_memory_mb": 365.421875,
+    "max_increase_mb": 341.203125,
+    "measurement_count": 12,
+    "measurements": [
+      {
+        "label": "00_baseline",
+        "description": "스크립트 시작 직후",
+        "process_memory_mb": 24.21875,
+        "memory_increase_mb": 0.0,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.278331756591797,
+        "system_available_gb": 57.51273727416992,
+        "system_percent": 8.0,
+        "timestamp": 1761909907.1507056
+      },
+      {
+        "label": "01_after_import_tenseal",
+        "description": "TenSEAL 라이브러리 import 완료",
+        "process_memory_mb": 40.921875,
+        "memory_increase_mb": 16.703125,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.289314270019531,
+        "system_available_gb": 57.50175476074219,
+        "system_percent": 8.0,
+        "timestamp": 1761909907.7874734
+      },
+      {
+        "label": "02_after_create_context",
+        "description": "CKKS 컨텍스트 생성 완료",
+        "process_memory_mb": 126.08203125,
+        "memory_increase_mb": 101.86328125,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.373332977294922,
+        "system_available_gb": 57.4177360534668,
+        "system_percent": 8.2,
+        "timestamp": 1761909908.583693
+      },
+      {
+        "label": "03_after_extract_public_key",
+        "description": "공개키 추출 완료 (33.83MB)",
+        "process_memory_mb": 168.78125,
+        "memory_increase_mb": 144.5625,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.481418609619141,
+        "system_available_gb": 57.30965042114258,
+        "system_percent": 8.3,
+        "timestamp": 1761909909.4332604
+      },
+      {
+        "label": "04_after_encrypt_1",
+        "description": "1개 값 암호화 완료 (326.60KB)",
+        "process_memory_mb": 169.33984375,
+        "memory_increase_mb": 145.12109375,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.480918884277344,
+        "system_available_gb": 57.310150146484375,
+        "system_percent": 8.3,
+        "timestamp": 1761909910.0511458
+      },
+      {
+        "label": "05_after_decrypt_1",
+        "description": "1개 값 복호화 완료 (결과: 1.261000)",
+        "process_memory_mb": 169.33984375,
+        "memory_increase_mb": 145.12109375,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.4802398681640625,
+        "system_available_gb": 57.310829162597656,
+        "system_percent": 8.3,
+        "timestamp": 1761909910.6567147
+      },
+      {
+        "label": "06_after_encrypt_10",
+        "description": "10개 값 암호화 완료 (총 3264.39KB)",
+        "process_memory_mb": 170.33984375,
+        "memory_increase_mb": 146.12109375,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.479701995849609,
+        "system_available_gb": 57.31136703491211,
+        "system_percent": 8.3,
+        "timestamp": 1761909911.2995243
+      },
+      {
+        "label": "07_after_decrypt_10",
+        "description": "10개 값 복호화 완료",
+        "process_memory_mb": 170.33984375,
+        "memory_increase_mb": 146.12109375,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.478790283203125,
+        "system_available_gb": 57.31227111816406,
+        "system_percent": 8.3,
+        "timestamp": 1761909911.911496
+      },
+      {
+        "label": "08_after_cleanup",
+        "description": "메모리 정리 완료",
+        "process_memory_mb": 170.33984375,
+        "memory_increase_mb": 146.12109375,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.477867126464844,
+        "system_available_gb": 57.313194274902344,
+        "system_percent": 8.3,
+        "timestamp": 1761909912.6196988
+      },
+      {
+        "label": "09_after_verifier_init",
+        "description": "CKKSVerifier 초기화 완료",
+        "process_memory_mb": 365.421875,
+        "memory_increase_mb": 341.203125,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.6145172119140625,
+        "system_available_gb": 57.17654800415039,
+        "system_percent": 8.5,
+        "timestamp": 1761909913.9365678
+      },
+      {
+        "label": "10_after_100_decrypts",
+        "description": "100회 복호화 완료",
+        "process_memory_mb": 365.421875,
+        "memory_increase_mb": 341.203125,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.6128997802734375,
+        "system_available_gb": 57.178165435791016,
+        "system_percent": 8.5,
+        "timestamp": 1761909914.8820434
+      },
+      {
+        "label": "11_final_cleanup",
+        "description": "최종 정리 완료",
+        "process_memory_mb": 365.421875,
+        "memory_increase_mb": 341.203125,
+        "system_total_gb": 62.51702117919922,
+        "system_used_gb": 4.612598419189453,
+        "system_available_gb": 57.17850875854492,
+        "system_percent": 8.5,
+        "timestamp": 1761909915.590741
+      }
+    ]
+  },
+  "context_info": {
+    "context_size_mb": 0.6727056503295898,
+    "context_size_bytes": 705383,
+    "public_key_size_mb": 33.83437728881836,
+    "public_key_size_bytes": 35477916,
+    "encrypted_data_size_kb": 326.6025390625,
+    "encrypted_data_size_bytes": 334441
+  },
+  "timestamp": 1761909915.5912373
+}

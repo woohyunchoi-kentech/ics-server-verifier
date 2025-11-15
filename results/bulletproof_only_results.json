@@ -1,0 +1,113 @@
+{
+  "experiments": [
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 43.2265625,
+      "peak_mb": 43.2265625,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 43.78125,
+      "peak_mb": 43.78125,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 43.64453125,
+      "peak_mb": 43.64453125,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 43.60546875,
+      "peak_mb": 43.60546875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 43.8515625,
+      "peak_mb": 43.8515625,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 43.4453125,
+      "peak_mb": 43.4453125,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 375.125,
+      "peak_mb": 375.125,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 375.125,
+      "peak_mb": 375.125,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 375.125,
+      "peak_mb": 375.125,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 375.125,
+      "peak_mb": 375.875,
+      "increase_mb": 0.75
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 375.125,
+      "peak_mb": 375.875,
+      "increase_mb": 0.75
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 375.125,
+      "peak_mb": 375.875,
+      "increase_mb": 0.75
+    }
+  ],
+  "timestamp": 1761985708.1075695
+}

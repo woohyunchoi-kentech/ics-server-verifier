@@ -1,0 +1,376 @@
+[
+  {
+    "input": 0.0,
+    "output": -6.260004907087616e-10,
+    "error_rate": 6.260004907087616e-10,
+    "status": "성공",
+    "processing_time": 158.22022408246994
+  },
+  {
+    "input": 1.0,
+    "output": 0.9999999998307526,
+    "error_rate": 1.6924739387746968e-08,
+    "status": "성공",
+    "processing_time": 147.64553308486938
+  },
+  {
+    "input": -1.0,
+    "output": -0.9999999996143962,
+    "error_rate": 3.85603771135834e-08,
+    "status": "성공",
+    "processing_time": 147.19283999875188
+  },
+  {
+    "input": 42.123,
+    "output": 42.12299999838624,
+    "error_rate": 3.831057236542766e-09,
+    "status": "성공",
+    "processing_time": 148.18013785406947
+  },
+  {
+    "input": -42.123,
+    "output": -42.12300000013771,
+    "error_rate": 3.2692421626585243e-10,
+    "status": "성공",
+    "processing_time": 146.9208560883999
+  },
+  {
+    "input": 1e-06,
+    "output": 9.997142606432989e-07,
+    "error_rate": 0.02857393567010982,
+    "status": "성공",
+    "processing_time": 146.98794204741716
+  },
+  {
+    "input": 0.123456789,
+    "output": 0.12345678787186122,
+    "error_rate": 9.137924175561213e-07,
+    "status": "성공",
+    "processing_time": 147.53744611516595
+  },
+  {
+    "input": 3.141592653589793,
+    "output": 3.141592655094002,
+    "error_rate": 4.788045184131356e-08,
+    "status": "성공",
+    "processing_time": 148.63447309471667
+  },
+  {
+    "input": 0.1,
+    "output": 0.09999999999411702,
+    "error_rate": 5.882988540761858e-09,
+    "status": "성공",
+    "processing_time": 147.422299021855
+  },
+  {
+    "input": 0.01,
+    "output": 0.009999998913619067,
+    "error_rate": 1.086380933129627e-05,
+    "status": "성공",
+    "processing_time": 148.50107114762068
+  },
+  {
+    "input": 0.001,
+    "output": 0.0010000012448941878,
+    "error_rate": 0.00012448941877352127,
+    "status": "성공",
+    "processing_time": 148.43074698001146
+  },
+  {
+    "input": 0.0001,
+    "output": 9.999540866444843e-05,
+    "error_rate": 0.004591335551578897,
+    "status": "성공",
+    "processing_time": 146.09589893370867
+  },
+  {
+    "input": 1e-05,
+    "output": 9.99872633378753e-06,
+    "error_rate": 0.012736662124708776,
+    "status": "성공",
+    "processing_time": 146.3340469636023
+  },
+  {
+    "input": -0.1,
+    "output": -0.1000000021182903,
+    "error_rate": 2.1182902931737857e-06,
+    "status": "성공",
+    "processing_time": 146.98617393150926
+  },
+  {
+    "input": -0.01,
+    "output": -0.01000000159776847,
+    "error_rate": 1.5977684696133476e-05,
+    "status": "성공",
+    "processing_time": 148.16744881682098
+  },
+  {
+    "input": -0.001,
+    "output": -0.0009999992068328756,
+    "error_rate": 7.931671244278127e-05,
+    "status": "성공",
+    "processing_time": 147.09543902426958
+  },
+  {
+    "input": -0.0001,
+    "output": -9.999853872231344e-05,
+    "error_rate": 0.0014612776865684197,
+    "status": "성공",
+    "processing_time": 147.8350420948118
+  },
+  {
+    "input": -1e-05,
+    "output": -1.0002014111689078e-05,
+    "error_rate": 0.020141116890775943,
+    "status": "성공",
+    "processing_time": 148.49868207238615
+  },
+  {
+    "input": 10.0,
+    "output": 9.999999998774486,
+    "error_rate": 1.225513912572751e-08,
+    "status": "성공",
+    "processing_time": 148.75981188379228
+  },
+  {
+    "input": 100.0,
+    "output": 99.99999999738662,
+    "error_rate": 2.6133761821256485e-09,
+    "status": "성공",
+    "processing_time": 148.4745549969375
+  },
+  {
+    "input": 1000.0,
+    "output": 999.9999999993498,
+    "error_rate": 6.50175024929922e-11,
+    "status": "성공",
+    "processing_time": 147.5412859581411
+  },
+  {
+    "input": -10.0,
+    "output": -9.999999998284137,
+    "error_rate": 1.715863007234475e-08,
+    "status": "성공",
+    "processing_time": 147.56161510013044
+  },
+  {
+    "input": -100.0,
+    "output": -99.99999999941036,
+    "error_rate": 5.896367838431615e-10,
+    "status": "성공",
+    "processing_time": 147.95117708854377
+  },
+  {
+    "input": -1000.0,
+    "output": -999.9999999986377,
+    "error_rate": 1.3623093764181248e-10,
+    "status": "성공",
+    "processing_time": 147.42296189069748
+  },
+  {
+    "input": 10000.0,
+    "output": 10000.000000002026,
+    "error_rate": 2.0263541955500842e-11,
+    "status": "성공",
+    "processing_time": 147.38566102460027
+  },
+  {
+    "input": 100000.0,
+    "output": 99999.99999999818,
+    "error_rate": 1.8189894035458565e-12,
+    "status": "성공",
+    "processing_time": 149.5223850943148
+  },
+  {
+    "input": 1000000.0,
+    "output": 1000000.0000000015,
+    "error_rate": 1.5133991837501525e-13,
+    "status": "성공",
+    "processing_time": 148.19653797894716
+  },
+  {
+    "input": -10000.0,
+    "output": -10000.000000000155,
+    "error_rate": 1.5461409930139782e-12,
+    "status": "성공",
+    "processing_time": 148.02764891646802
+  },
+  {
+    "input": -100000.0,
+    "output": -100000.00000000304,
+    "error_rate": 3.041350282728672e-12,
+    "status": "성공",
+    "processing_time": 147.4437180440873
+  },
+  {
+    "input": -1000000.0,
+    "output": -999999.9999999987,
+    "error_rate": 1.280568540096283e-13,
+    "status": "성공",
+    "processing_time": 146.96597820147872
+  },
+  {
+    "input": 1000000.0,
+    "output": 1000000.0000000019,
+    "error_rate": 1.8626451492309569e-13,
+    "status": "성공",
+    "processing_time": 147.38472597673535
+  },
+  {
+    "input": 10000000.0,
+    "output": 10000000.0,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 146.55855996534228
+  },
+  {
+    "input": 100000000.0,
+    "output": 100000000.0,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 147.70398591645062
+  },
+  {
+    "input": 1000000000.0,
+    "output": 1000000000.0,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 149.4029371533543
+  },
+  {
+    "input": 10000000000.0,
+    "output": 10000000000.0,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 149.96684808284044
+  },
+  {
+    "input": -1000000.0,
+    "output": -1000000.0000000001,
+    "error_rate": 1.164153218269348e-14,
+    "status": "성공",
+    "processing_time": 148.82850414142013
+  },
+  {
+    "input": -10000000.0,
+    "output": -10000000.000000002,
+    "error_rate": 1.862645149230957e-14,
+    "status": "성공",
+    "processing_time": 147.2817100584507
+  },
+  {
+    "input": -100000000.0,
+    "output": -100000000.0,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 148.44311587512493
+  },
+  {
+    "input": -1000000000.0,
+    "output": -1000000000.0,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 147.51675096340477
+  },
+  {
+    "input": -10000000000.0,
+    "output": -10000000000.0,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 147.802788997069
+  },
+  {
+    "input": 1000000000000000.0,
+    "output": 1000000000000000.0,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 147.63371995650232
+  },
+  {
+    "input": 1e+20,
+    "output": 1e+20,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 148.41799717396498
+  },
+  {
+    "input": 1e+30,
+    "status": "암호화 실패",
+    "error": "encoded values are too large"
+  },
+  {
+    "input": -1000000000000000.0,
+    "output": -1000000000000000.0,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 148.3828998170793
+  },
+  {
+    "input": -1e+20,
+    "output": -1e+20,
+    "error_rate": 0.0,
+    "status": "성공",
+    "processing_time": 147.88311789743602
+  },
+  {
+    "input": -1e+30,
+    "status": "암호화 실패",
+    "error": "encoded values are too large"
+  },
+  {
+    "input": 1e-06,
+    "output": 9.97808400048901e-07,
+    "error_rate": 0.2191599951098858,
+    "status": "성공",
+    "processing_time": 148.54857116006315
+  },
+  {
+    "input": 1e-10,
+    "output": 6.492339797964096e-10,
+    "error_rate": 549.2339797964097,
+    "status": "높은 오차",
+    "processing_time": 148.15645199269056
+  },
+  {
+    "input": 1e-15,
+    "output": 6.080017146137087e-10,
+    "error_rate": 60800071.46137087,
+    "status": "높은 오차",
+    "processing_time": 146.70119993388653
+  },
+  {
+    "input": -1e-06,
+    "output": -9.994580533647573e-07,
+    "error_rate": 0.054194663524267724,
+    "status": "성공",
+    "processing_time": 149.8950149398297
+  },
+  {
+    "input": -1e-10,
+    "output": 5.473084749296897e-11,
+    "error_rate": 154.73084749296896,
+    "status": "높은 오차",
+    "processing_time": 149.5347658637911
+  },
+  {
+    "input": -1e-15,
+    "output": -1.866034963020517e-09,
+    "error_rate": 186603396.30205172,
+    "status": "높은 오차",
+    "processing_time": 149.12497391924262
+  },
+  {
+    "input": Infinity,
+    "output": -1.962289388757199e-06,
+    "error_rate": NaN,
+    "status": "높은 오차",
+    "processing_time": 147.57600706070662
+  },
+  {
+    "input": -Infinity,
+    "output": -1.962282112799585e-06,
+    "error_rate": NaN,
+    "status": "높은 오차",
+    "processing_time": 147.61420688591897
+  }
+]

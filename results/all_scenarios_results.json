@@ -1,0 +1,221 @@
+{
+  "experiments": [
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 35.609375,
+      "peak_mb": 285.3203125,
+      "increase_mb": 249.7109375
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 35.25,
+      "peak_mb": 286.046875,
+      "increase_mb": 250.796875
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 35.203125,
+      "peak_mb": 286.10546875,
+      "increase_mb": 250.90234375
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 35.45703125,
+      "peak_mb": 285.5234375,
+      "increase_mb": 250.06640625
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 35.37890625,
+      "peak_mb": 285.6875,
+      "increase_mb": 250.30859375
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 34.97265625,
+      "peak_mb": 285.42578125,
+      "increase_mb": 250.453125
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "network",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "network",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "network",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "network",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "network",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "network",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 43.4609375,
+      "peak_mb": 43.4609375,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 43.609375,
+      "peak_mb": 43.609375,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 43.40234375,
+      "peak_mb": 43.40234375,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 43.609375,
+      "peak_mb": 43.609375,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 43.25390625,
+      "peak_mb": 43.25390625,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 43.5546875,
+      "peak_mb": 43.5546875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "network",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 49.13671875,
+      "peak_mb": 49.13671875,
+      "increase_mb": 0.0
+    }
+  ],
+  "timestamp": 1761967844.4696786
+}

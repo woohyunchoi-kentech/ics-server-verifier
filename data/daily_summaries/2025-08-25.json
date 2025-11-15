@@ -1,0 +1,14 @@
+{
+  "date": "2025-08-25",
+  "sensors": {},
+  "algorithms": {},
+  "total_records": 0,
+  "total_success": 0,
+  "performance": {
+    "avg_processing_time_ms": 0,
+    "min_processing_time_ms": Infinity,
+    "max_processing_time_ms": 0
+  },
+  "created_at": "2025-08-25T19:53:48.978891",
+  "success_rate": 0
+}

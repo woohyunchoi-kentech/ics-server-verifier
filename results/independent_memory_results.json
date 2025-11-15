@@ -1,0 +1,112 @@
+{
+  "experiments": [
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 35.66015625,
+      "peak_mb": 286.16015625,
+      "increase_mb": 250.5
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 35.2578125,
+      "peak_mb": 286.21484375,
+      "increase_mb": 250.95703125
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 35.046875,
+      "peak_mb": 284.83984375,
+      "increase_mb": 249.79296875
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 34.9921875,
+      "peak_mb": 285.5390625,
+      "increase_mb": 250.546875
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 35.08203125,
+      "peak_mb": 286.53125,
+      "increase_mb": 251.44921875
+    },
+    {
+      "algorithm": "ckks",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 35.59765625,
+      "peak_mb": 286.21484375,
+      "increase_mb": 250.6171875
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 43.8671875,
+      "peak_mb": 43.8671875,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 43.74609375,
+      "peak_mb": 43.74609375,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 43.23828125,
+      "peak_mb": 43.23828125,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 43.80859375,
+      "peak_mb": 43.80859375,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 43.45703125,
+      "peak_mb": 43.45703125,
+      "increase_mb": 0.0
+    },
+    {
+      "algorithm": "bulletproof",
+      "exp_type": "local",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 43.0078125,
+      "peak_mb": 43.0078125,
+      "increase_mb": 0.0
+    }
+  ]
+}

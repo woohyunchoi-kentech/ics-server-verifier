@@ -1,0 +1,41 @@
+{
+  "commitment": "0x03193a47b750cc09d576e533c80f5ddc877944206ac6224b84fb77a8b29696d15e",
+  "proof": {
+    "A": "0x02ed3bace23c5e17652e174c835fb72bf53ee306b3406a26890221b4cef7500f88",
+    "S": "0x03cd5a3be41717d65683fe7a9de8ae5b4b8feced69f26a8b55eeefbcc2e74b75fb",
+    "T1": "0x0385a7b790fc9d962493788317e4874a4ab07f1e9c78c773c47f2f6c96df756f05",
+    "T2": "0x02cfd70505faacd3caf4419000bf4b6ab9e7dc2e4bcf43bbcaa550839cf4713b42",
+    "tau_x": "0xEF2FA6924CF0094F8E79CBE44DFEEF131C49F87923602393779DFF6893FC4400",
+    "mu": "0x2A",
+    "t": "0x8DE2983BE77883D00F040876A2CBCCB223179E661C774BF79D77EA9A06136FE0",
+    "inner_product_proof": {
+      "a": "0x4D",
+      "b": "0x58",
+      "L": [
+        "0x02ed3bace23c5e17652e174c835fb72bf53ee306b3406a26890221b4cef7500f88",
+        "0x02311091dd9860e8e20ee13473c1155f5f69635e394704eaa74009452246cfa9b3",
+        "0x023049f7ffc71d744bd9bed6f42dc6a28974e3a1b9d30671f800e5d46389103c7e",
+        "0x0234c1fd04d301be89b31c0442d3e6ac24883928b45a9340781867d4232ec2dbdf",
+        "0x021880c9ad32fbb07e1fb52a688d9d6fe6db0df90ecd4c9483203f636ee00926dc"
+      ],
+      "R": [
+        "0x03cd5a3be41717d65683fe7a9de8ae5b4b8feced69f26a8b55eeefbcc2e74b75fb",
+        "0x02ff07f3118a9df035e9fad85eb6c7bfe42b02f01ca99ceea3bf7ffdba93c4750d",
+        "0x036c0d1f1784e47ff04108c1d9049df6b3658aa6490ef4ef1ac1e4dbfd90ac0427",
+        "0x028d8b9855c7c052a34146fd20ffb658bea4b9f69e0d825ebec16e8c3ce2b526a1",
+        "0x03da9b9e9ab699c11cef8b8cdbd452f7c5ca6dd9da7a9efa19acc0a89758554b6c"
+      ]
+    }
+  },
+  "range": [
+    20,
+    30
+  ],
+  "metadata": {
+    "sensor_id": "equation_solver_1757055918",
+    "timestamp": 1757055918,
+    "sensor_value_committed": 25.5,
+    "location": "mathematical_solution",
+    "equation_status": "left_equals_right_TRUE_GUARANTEED"
+  }
+}

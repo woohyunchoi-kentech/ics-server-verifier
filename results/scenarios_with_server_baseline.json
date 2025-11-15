@@ -1,0 +1,3269 @@
+{
+  "server_start_baseline": {
+    "rss_mb": 49.30078125,
+    "vms_mb": 65.95703125
+  },
+  "experiments": [
+    {
+      "scenario": "ckks_local_1sensor_1hz",
+      "algorithm": "ckks",
+      "experiment_type": "local",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 36.76171875,
+      "peak_mb": 286.51171875,
+      "average_mb": 266.8680889423077,
+      "final_mb": 286.51171875,
+      "memory_increase_mb": 249.75,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 36.76171875,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 49.13554763793945,
+            "used_gb": 12.65521240234375,
+            "percent": 21.4
+          },
+          "timestamp": 1761968256.712409
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 283.703125,
+          "memory_increase_mb": 246.94140625,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.09676742553711,
+            "used_gb": 13.693717956542969,
+            "percent": 23.1
+          },
+          "timestamp": 1761968260.5661612
+        },
+        {
+          "label": "02_context_ready",
+          "process_memory_mb": 283.703125,
+          "memory_increase_mb": 246.94140625,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.093650817871094,
+            "used_gb": 13.696834564208984,
+            "percent": 23.1
+          },
+          "timestamp": 1761968260.6713693
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 249.75,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.089332580566406,
+            "used_gb": 13.701152801513672,
+            "percent": 23.1
+          },
+          "timestamp": 1761968261.790814
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 249.75,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.087650299072266,
+            "used_gb": 13.702835083007812,
+            "percent": 23.1
+          },
+          "timestamp": 1761968262.9032555
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 249.75,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.08645248413086,
+            "used_gb": 13.704025268554688,
+            "percent": 23.1
+          },
+          "timestamp": 1761968264.0158145
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 249.75,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.087589263916016,
+            "used_gb": 13.702896118164062,
+            "percent": 23.1
+          },
+          "timestamp": 1761968265.1280096
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 249.75,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.09403991699219,
+            "used_gb": 13.696441650390625,
+            "percent": 23.1
+          },
+          "timestamp": 1761968266.2408051
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 249.75,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.09968185424805,
+            "used_gb": 13.690799713134766,
+            "percent": 23.1
+          },
+          "timestamp": 1761968267.3528707
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 249.75,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.107540130615234,
+            "used_gb": 13.682937622070312,
+            "percent": 23.0
+          },
+          "timestamp": 1761968268.465517
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 249.75,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.11473846435547,
+            "used_gb": 13.67574691772461,
+            "percent": 23.0
+          },
+          "timestamp": 1761968269.5783837
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 249.75,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.12384033203125,
+            "used_gb": 13.666645050048828,
+            "percent": 23.0
+          },
+          "timestamp": 1761968270.6905491
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 249.75,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.12620544433594,
+            "used_gb": 13.66427993774414,
+            "percent": 23.0
+          },
+          "timestamp": 1761968270.7965164
+        }
+      ],
+      "timestamp": 1761968270.7966392,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "ckks_local_1sensor_2hz",
+      "algorithm": "ckks",
+      "experiment_type": "local",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 286.51171875,
+      "peak_mb": 287.00390625,
+      "average_mb": 286.88912259615387,
+      "final_mb": 287.00390625,
+      "memory_increase_mb": 0.4921875,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 286.51171875,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13092803955078,
+            "used_gb": 13.659557342529297,
+            "percent": 23.0
+          },
+          "timestamp": 1761968271.9026964
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 286.50390625,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.142024993896484,
+            "used_gb": 13.648460388183594,
+            "percent": 23.0
+          },
+          "timestamp": 1761968272.1632612
+        },
+        {
+          "label": "02_context_ready",
+          "process_memory_mb": 286.50390625,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.14387130737305,
+            "used_gb": 13.646614074707031,
+            "percent": 23.0
+          },
+          "timestamp": 1761968272.2689552
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.4921875,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.14836883544922,
+            "used_gb": 13.642105102539062,
+            "percent": 23.0
+          },
+          "timestamp": 1761968273.3949924
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.4921875,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.150333404541016,
+            "used_gb": 13.640148162841797,
+            "percent": 23.0
+          },
+          "timestamp": 1761968274.513512
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.4921875,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15000915527344,
+            "used_gb": 13.640472412109375,
+            "percent": 23.0
+          },
+          "timestamp": 1761968275.6325772
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.4921875,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15431594848633,
+            "used_gb": 13.63616943359375,
+            "percent": 23.0
+          },
+          "timestamp": 1761968276.7521877
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.4921875,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.16224670410156,
+            "used_gb": 13.62823486328125,
+            "percent": 23.0
+          },
+          "timestamp": 1761968277.8712485
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.4921875,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.169960021972656,
+            "used_gb": 13.62051010131836,
+            "percent": 22.9
+          },
+          "timestamp": 1761968278.9902935
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.4921875,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.172271728515625,
+            "used_gb": 13.618206024169922,
+            "percent": 22.9
+          },
+          "timestamp": 1761968280.1096594
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.4921875,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.17527770996094,
+            "used_gb": 13.61520767211914,
+            "percent": 22.9
+          },
+          "timestamp": 1761968281.2287197
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.4921875,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.17668533325195,
+            "used_gb": 13.613800048828125,
+            "percent": 22.9
+          },
+          "timestamp": 1761968282.3479679
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.4921875,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.18026351928711,
+            "used_gb": 13.610221862792969,
+            "percent": 22.9
+          },
+          "timestamp": 1761968282.9540572
+        }
+      ],
+      "timestamp": 1761968282.9541802,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "ckks_local_1sensor_10hz",
+      "algorithm": "ckks",
+      "experiment_type": "local",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 287.00390625,
+      "peak_mb": 287.00390625,
+      "average_mb": 286.7659254807692,
+      "final_mb": 286.74609375,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 287.00390625,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.18263244628906,
+            "used_gb": 13.607845306396484,
+            "percent": 22.9
+          },
+          "timestamp": 1761968284.0608382
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.190284729003906,
+            "used_gb": 13.600200653076172,
+            "percent": 22.9
+          },
+          "timestamp": 1761968284.322737
+        },
+        {
+          "label": "02_context_ready",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.19004440307617,
+            "used_gb": 13.600440979003906,
+            "percent": 22.9
+          },
+          "timestamp": 1761968284.4285285
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.19071960449219,
+            "used_gb": 13.59975814819336,
+            "percent": 22.9
+          },
+          "timestamp": 1761968285.6047285
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.195064544677734,
+            "used_gb": 13.595417022705078,
+            "percent": 22.9
+          },
+          "timestamp": 1761968286.6678672
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.19772720336914,
+            "used_gb": 13.59274673461914,
+            "percent": 22.9
+          },
+          "timestamp": 1761968287.7320454
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.20041275024414,
+            "used_gb": 13.590057373046875,
+            "percent": 22.9
+          },
+          "timestamp": 1761968288.7954605
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.19960021972656,
+            "used_gb": 13.590873718261719,
+            "percent": 22.9
+          },
+          "timestamp": 1761968289.859018
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.160484313964844,
+            "used_gb": 13.630001068115234,
+            "percent": 23.0
+          },
+          "timestamp": 1761968290.9231856
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 47.62562561035156,
+            "used_gb": 14.164859771728516,
+            "percent": 23.8
+          },
+          "timestamp": 1761968291.9858365
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 47.373043060302734,
+            "used_gb": 14.417438507080078,
+            "percent": 24.2
+          },
+          "timestamp": 1761968293.0510077
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 47.035640716552734,
+            "used_gb": 14.754833221435547,
+            "percent": 24.8
+          },
+          "timestamp": 1761968294.1095357
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": -0.2578125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 46.86457824707031,
+            "used_gb": 14.925891876220703,
+            "percent": 25.0
+          },
+          "timestamp": 1761968294.6337528
+        }
+      ],
+      "timestamp": 1761968294.633844,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "ckks_local_10sensor_1hz",
+      "algorithm": "ckks",
+      "experiment_type": "local",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 286.74609375,
+      "peak_mb": 286.74609375,
+      "average_mb": 286.73888221153845,
+      "final_mb": 286.73828125,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 286.74609375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 46.35713577270508,
+            "used_gb": 15.433338165283203,
+            "percent": 25.8
+          },
+          "timestamp": 1761968295.7403822
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 46.27978515625,
+            "used_gb": 15.510700225830078,
+            "percent": 26.0
+          },
+          "timestamp": 1761968295.9933598
+        },
+        {
+          "label": "02_context_ready",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 46.241455078125,
+            "used_gb": 15.549030303955078,
+            "percent": 26.0
+          },
+          "timestamp": 1761968296.099588
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.04019546508789,
+            "used_gb": 16.750289916992188,
+            "percent": 28.0
+          },
+          "timestamp": 1761968297.2708125
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 44.89641189575195,
+            "used_gb": 16.89406967163086,
+            "percent": 28.2
+          },
+          "timestamp": 1761968298.328847
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 44.901187896728516,
+            "used_gb": 16.889297485351562,
+            "percent": 28.2
+          },
+          "timestamp": 1761968299.3876889
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.03742980957031,
+            "used_gb": 16.753047943115234,
+            "percent": 28.0
+          },
+          "timestamp": 1761968300.4507058
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.12368392944336,
+            "used_gb": 16.66680145263672,
+            "percent": 27.8
+          },
+          "timestamp": 1761968301.5094366
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.19401168823242,
+            "used_gb": 16.596473693847656,
+            "percent": 27.7
+          },
+          "timestamp": 1761968302.5683324
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.229461669921875,
+            "used_gb": 16.561019897460938,
+            "percent": 27.7
+          },
+          "timestamp": 1761968303.6288254
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.04084777832031,
+            "used_gb": 16.7320556640625,
+            "percent": 28.0
+          },
+          "timestamp": 1761968304.6936119
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.02912902832031,
+            "used_gb": 16.743736267089844,
+            "percent": 28.0
+          },
+          "timestamp": 1761968305.7554166
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": -0.0078125,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.03019332885742,
+            "used_gb": 16.74271011352539,
+            "percent": 28.0
+          },
+          "timestamp": 1761968306.7077923
+        }
+      ],
+      "timestamp": 1761968306.7078867,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "ckks_local_10sensor_2hz",
+      "algorithm": "ckks",
+      "experiment_type": "local",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 286.73828125,
+      "peak_mb": 286.984375,
+      "average_mb": 286.966796875,
+      "final_mb": 286.984375,
+      "memory_increase_mb": 0.24609375,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 286.73828125,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.04256820678711,
+            "used_gb": 16.730335235595703,
+            "percent": 28.0
+          },
+          "timestamp": 1761968307.8142335
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.047611236572266,
+            "used_gb": 16.725292205810547,
+            "percent": 27.9
+          },
+          "timestamp": 1761968308.0676687
+        },
+        {
+          "label": "02_context_ready",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.050289154052734,
+            "used_gb": 16.722614288330078,
+            "percent": 27.9
+          },
+          "timestamp": 1761968308.174747
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.199134826660156,
+            "used_gb": 16.573760986328125,
+            "percent": 27.7
+          },
+          "timestamp": 1761968309.3028152
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.23094177246094,
+            "used_gb": 16.541950225830078,
+            "percent": 27.7
+          },
+          "timestamp": 1761968310.3081574
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.247676849365234,
+            "used_gb": 16.52520751953125,
+            "percent": 27.6
+          },
+          "timestamp": 1761968311.3155963
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.34650802612305,
+            "used_gb": 16.426380157470703,
+            "percent": 27.5
+          },
+          "timestamp": 1761968312.3195274
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.37370300292969,
+            "used_gb": 16.399181365966797,
+            "percent": 27.4
+          },
+          "timestamp": 1761968313.324158
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.38167190551758,
+            "used_gb": 16.39120864868164,
+            "percent": 27.4
+          },
+          "timestamp": 1761968314.3298016
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.38878631591797,
+            "used_gb": 16.384109497070312,
+            "percent": 27.4
+          },
+          "timestamp": 1761968315.341092
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.38388442993164,
+            "used_gb": 16.389007568359375,
+            "percent": 27.4
+          },
+          "timestamp": 1761968316.3448033
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.40726852416992,
+            "used_gb": 16.365631103515625,
+            "percent": 27.4
+          },
+          "timestamp": 1761968317.346158
+        },
+        {
+          "label": "measurement_9",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.41752624511719,
+            "used_gb": 16.35537338256836,
+            "percent": 27.4
+          },
+          "timestamp": 1761968318.3534796
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.24609375,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.444847106933594,
+            "used_gb": 16.328048706054688,
+            "percent": 27.3
+          },
+          "timestamp": 1761968318.9026396
+        }
+      ],
+      "timestamp": 1761968318.9027503,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "ckks_local_10sensor_10hz",
+      "algorithm": "ckks",
+      "experiment_type": "local",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 286.984375,
+      "peak_mb": 286.984375,
+      "average_mb": 286.984375,
+      "final_mb": 286.984375,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.43096923828125,
+            "used_gb": 16.34192657470703,
+            "percent": 27.3
+          },
+          "timestamp": 1761968320.0091138
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.44775390625,
+            "used_gb": 16.32514190673828,
+            "percent": 27.3
+          },
+          "timestamp": 1761968320.2702384
+        },
+        {
+          "label": "02_context_ready",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.44775390625,
+            "used_gb": 16.32514190673828,
+            "percent": 27.3
+          },
+          "timestamp": 1761968320.3776665
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.45228958129883,
+            "used_gb": 16.320579528808594,
+            "percent": 27.3
+          },
+          "timestamp": 1761968321.494822
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.470027923583984,
+            "used_gb": 16.302852630615234,
+            "percent": 27.3
+          },
+          "timestamp": 1761968322.5027604
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.48012924194336,
+            "used_gb": 16.292739868164062,
+            "percent": 27.3
+          },
+          "timestamp": 1761968323.5159342
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.49643325805664,
+            "used_gb": 16.276412963867188,
+            "percent": 27.2
+          },
+          "timestamp": 1761968324.5179553
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.512638092041016,
+            "used_gb": 16.260215759277344,
+            "percent": 27.2
+          },
+          "timestamp": 1761968325.5272682
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.52373504638672,
+            "used_gb": 16.249126434326172,
+            "percent": 27.2
+          },
+          "timestamp": 1761968326.5401146
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.52928161621094,
+            "used_gb": 16.24359893798828,
+            "percent": 27.2
+          },
+          "timestamp": 1761968327.5420637
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.540157318115234,
+            "used_gb": 16.232730865478516,
+            "percent": 27.2
+          },
+          "timestamp": 1761968328.5527525
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.530582427978516,
+            "used_gb": 16.24230194091797,
+            "percent": 27.2
+          },
+          "timestamp": 1761968329.5665815
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 286.984375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 45.52519989013672,
+            "used_gb": 16.247692108154297,
+            "percent": 27.2
+          },
+          "timestamp": 1761968330.5266278
+        }
+      ],
+      "timestamp": 1761968330.5267262,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "ckks_network_1sensor_1hz",
+      "algorithm": "ckks",
+      "experiment_type": "network",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968331.560431
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968333.034632
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968334.194484
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968335.3588996
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968336.526855
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968337.6899252
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968338.8506446
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968340.0099638
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968341.1681144
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968342.1696951
+        }
+      ],
+      "timestamp": 1761968342.1698375,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "ckks_network_1sensor_2hz",
+      "algorithm": "ckks",
+      "experiment_type": "network",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968343.2071812
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968344.8522184
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968346.1765046
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968347.4959085
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968348.8158066
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968350.138453
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968351.458358
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968352.7780075
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968353.27909
+        }
+      ],
+      "timestamp": 1761968353.2792218,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "ckks_network_1sensor_10hz",
+      "algorithm": "ckks",
+      "experiment_type": "network",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968354.3129785
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968355.4090183
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968356.450165
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968357.4915054
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968358.5331478
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968359.5679982
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968360.6085174
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968361.6567175
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968362.7017276
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968363.7456815
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968364.3639164
+        }
+      ],
+      "timestamp": 1761968364.3640487,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "ckks_network_10sensor_1hz",
+      "algorithm": "ckks",
+      "experiment_type": "network",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968365.398881
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968366.9344301
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968369.323809
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968371.7191355
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968374.10005
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968376.4952154
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968377.4970531
+        }
+      ],
+      "timestamp": 1761968377.4972365,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "ckks_network_10sensor_2hz",
+      "algorithm": "ckks",
+      "experiment_type": "network",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968378.5313966
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968379.6853526
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968381.1724505
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968382.6672173
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968384.1759279
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968385.6742933
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968387.1552567
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968388.6378849
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968389.1392665
+        }
+      ],
+      "timestamp": 1761968389.1394603,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "ckks_network_10sensor_10hz",
+      "algorithm": "ckks",
+      "experiment_type": "network",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968390.176704
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968391.7091918
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968393.1570187
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968394.6179497
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968396.0717127
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968397.527471
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968398.9824665
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968400.4386296
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968400.5396793
+        }
+      ],
+      "timestamp": 1761968400.5398164,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "bulletproof_local_1sensor_1hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "local",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 290.77734375,
+      "peak_mb": 290.77734375,
+      "average_mb": 290.77734375,
+      "final_mb": 290.77734375,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.167938232421875,
+            "used_gb": 13.62253189086914,
+            "percent": 23.0
+          },
+          "timestamp": 1761968401.685908
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.167938232421875,
+            "used_gb": 13.62253189086914,
+            "percent": 23.0
+          },
+          "timestamp": 1761968401.8110626
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.167503356933594,
+            "used_gb": 13.622966766357422,
+            "percent": 23.0
+          },
+          "timestamp": 1761968402.9196057
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.16622543334961,
+            "used_gb": 13.624244689941406,
+            "percent": 23.0
+          },
+          "timestamp": 1761968404.0279565
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.16556930541992,
+            "used_gb": 13.624900817871094,
+            "percent": 23.0
+          },
+          "timestamp": 1761968405.1365216
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.16409683227539,
+            "used_gb": 13.626373291015625,
+            "percent": 23.0
+          },
+          "timestamp": 1761968406.244868
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1634407043457,
+            "used_gb": 13.627021789550781,
+            "percent": 23.0
+          },
+          "timestamp": 1761968407.352789
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.16197967529297,
+            "used_gb": 13.628482818603516,
+            "percent": 23.0
+          },
+          "timestamp": 1761968408.4607716
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.162166595458984,
+            "used_gb": 13.6282958984375,
+            "percent": 23.0
+          },
+          "timestamp": 1761968409.5705388
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15833282470703,
+            "used_gb": 13.632129669189453,
+            "percent": 23.0
+          },
+          "timestamp": 1761968410.6785288
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15895462036133,
+            "used_gb": 13.631500244140625,
+            "percent": 23.0
+          },
+          "timestamp": 1761968411.7866797
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15874481201172,
+            "used_gb": 13.63174057006836,
+            "percent": 23.0
+          },
+          "timestamp": 1761968411.9192848
+        }
+      ],
+      "timestamp": 1761968411.9194133,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "bulletproof_local_1sensor_2hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "local",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 290.77734375,
+      "peak_mb": 290.77734375,
+      "average_mb": 290.77734375,
+      "final_mb": 290.77734375,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.16200256347656,
+            "used_gb": 13.628482818603516,
+            "percent": 23.0
+          },
+          "timestamp": 1761968413.02763
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.16200256347656,
+            "used_gb": 13.628482818603516,
+            "percent": 23.0
+          },
+          "timestamp": 1761968413.1528428
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.16341781616211,
+            "used_gb": 13.627067565917969,
+            "percent": 23.0
+          },
+          "timestamp": 1761968414.260722
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.161495208740234,
+            "used_gb": 13.628986358642578,
+            "percent": 23.0
+          },
+          "timestamp": 1761968415.3690815
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1633186340332,
+            "used_gb": 13.62716293334961,
+            "percent": 23.0
+          },
+          "timestamp": 1761968416.4775598
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.165653228759766,
+            "used_gb": 13.624824523925781,
+            "percent": 23.0
+          },
+          "timestamp": 1761968417.586427
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.156253814697266,
+            "used_gb": 13.634223937988281,
+            "percent": 23.0
+          },
+          "timestamp": 1761968418.6951568
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1610221862793,
+            "used_gb": 13.629463195800781,
+            "percent": 23.0
+          },
+          "timestamp": 1761968419.8037486
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.162960052490234,
+            "used_gb": 13.627525329589844,
+            "percent": 23.0
+          },
+          "timestamp": 1761968420.9128366
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.16172790527344,
+            "used_gb": 13.62874984741211,
+            "percent": 23.0
+          },
+          "timestamp": 1761968422.020923
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.16227722167969,
+            "used_gb": 13.62820053100586,
+            "percent": 23.0
+          },
+          "timestamp": 1761968423.1296418
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.161582946777344,
+            "used_gb": 13.628894805908203,
+            "percent": 23.0
+          },
+          "timestamp": 1761968423.738131
+        }
+      ],
+      "timestamp": 1761968423.7382545,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "bulletproof_local_1sensor_10hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "local",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 290.77734375,
+      "peak_mb": 290.77734375,
+      "average_mb": 290.77734375,
+      "final_mb": 290.77734375,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15803146362305,
+            "used_gb": 13.6324462890625,
+            "percent": 23.0
+          },
+          "timestamp": 1761968424.8472083
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15803146362305,
+            "used_gb": 13.6324462890625,
+            "percent": 23.0
+          },
+          "timestamp": 1761968424.9723396
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15779113769531,
+            "used_gb": 13.632686614990234,
+            "percent": 23.0
+          },
+          "timestamp": 1761968426.0815036
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15755081176758,
+            "used_gb": 13.632919311523438,
+            "percent": 23.0
+          },
+          "timestamp": 1761968427.0913608
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15755081176758,
+            "used_gb": 13.632919311523438,
+            "percent": 23.0
+          },
+          "timestamp": 1761968428.1004143
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.157310485839844,
+            "used_gb": 13.633159637451172,
+            "percent": 23.0
+          },
+          "timestamp": 1761968429.1109579
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15593719482422,
+            "used_gb": 13.634532928466797,
+            "percent": 23.0
+          },
+          "timestamp": 1761968430.1203845
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.155216217041016,
+            "used_gb": 13.63525390625,
+            "percent": 23.0
+          },
+          "timestamp": 1761968431.1301982
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15673828125,
+            "used_gb": 13.633720397949219,
+            "percent": 23.0
+          },
+          "timestamp": 1761968432.141666
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.15708541870117,
+            "used_gb": 13.633373260498047,
+            "percent": 23.0
+          },
+          "timestamp": 1761968433.1519477
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.14004135131836,
+            "used_gb": 13.650413513183594,
+            "percent": 23.0
+          },
+          "timestamp": 1761968434.1613855
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1380729675293,
+            "used_gb": 13.652381896972656,
+            "percent": 23.0
+          },
+          "timestamp": 1761968435.1715071
+        }
+      ],
+      "timestamp": 1761968435.1716235,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "bulletproof_local_10sensor_1hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "local",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 290.77734375,
+      "peak_mb": 290.77734375,
+      "average_mb": 290.77734375,
+      "final_mb": 290.77734375,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.140384674072266,
+            "used_gb": 13.650070190429688,
+            "percent": 23.0
+          },
+          "timestamp": 1761968436.2799127
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.140384674072266,
+            "used_gb": 13.650070190429688,
+            "percent": 23.0
+          },
+          "timestamp": 1761968436.404682
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.139461517333984,
+            "used_gb": 13.650993347167969,
+            "percent": 23.0
+          },
+          "timestamp": 1761968437.5146952
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13942337036133,
+            "used_gb": 13.651031494140625,
+            "percent": 23.0
+          },
+          "timestamp": 1761968438.524818
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13957977294922,
+            "used_gb": 13.650867462158203,
+            "percent": 23.0
+          },
+          "timestamp": 1761968439.53464
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.137657165527344,
+            "used_gb": 13.652790069580078,
+            "percent": 23.0
+          },
+          "timestamp": 1761968440.544701
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13747787475586,
+            "used_gb": 13.652969360351562,
+            "percent": 23.0
+          },
+          "timestamp": 1761968441.55441
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.137237548828125,
+            "used_gb": 13.653209686279297,
+            "percent": 23.0
+          },
+          "timestamp": 1761968442.5635505
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13711166381836,
+            "used_gb": 13.653335571289062,
+            "percent": 23.0
+          },
+          "timestamp": 1761968443.5735767
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13711166381836,
+            "used_gb": 13.653335571289062,
+            "percent": 23.0
+          },
+          "timestamp": 1761968444.5830042
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1382942199707,
+            "used_gb": 13.652145385742188,
+            "percent": 23.0
+          },
+          "timestamp": 1761968445.5961168
+        },
+        {
+          "label": "measurement_9",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13810729980469,
+            "used_gb": 13.652332305908203,
+            "percent": 23.0
+          },
+          "timestamp": 1761968446.6058958
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13856506347656,
+            "used_gb": 13.651874542236328,
+            "percent": 23.0
+          },
+          "timestamp": 1761968447.5162327
+        }
+      ],
+      "timestamp": 1761968447.5163558,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "bulletproof_local_10sensor_2hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "local",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 290.77734375,
+      "peak_mb": 290.77734375,
+      "average_mb": 290.77734375,
+      "final_mb": 290.77734375,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1385612487793,
+            "used_gb": 13.651878356933594,
+            "percent": 23.0
+          },
+          "timestamp": 1761968448.6248093
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13887023925781,
+            "used_gb": 13.651569366455078,
+            "percent": 23.0
+          },
+          "timestamp": 1761968448.7500656
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13908004760742,
+            "used_gb": 13.651351928710938,
+            "percent": 23.0
+          },
+          "timestamp": 1761968449.8628194
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13872146606445,
+            "used_gb": 13.651710510253906,
+            "percent": 23.0
+          },
+          "timestamp": 1761968450.8744156
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13872146606445,
+            "used_gb": 13.651710510253906,
+            "percent": 23.0
+          },
+          "timestamp": 1761968451.8867059
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13872146606445,
+            "used_gb": 13.651710510253906,
+            "percent": 23.0
+          },
+          "timestamp": 1761968452.8980458
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13848114013672,
+            "used_gb": 13.65195083618164,
+            "percent": 23.0
+          },
+          "timestamp": 1761968453.9105406
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13899230957031,
+            "used_gb": 13.651432037353516,
+            "percent": 23.0
+          },
+          "timestamp": 1761968454.9224157
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.139495849609375,
+            "used_gb": 13.650928497314453,
+            "percent": 23.0
+          },
+          "timestamp": 1761968455.934839
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.13925552368164,
+            "used_gb": 13.651168823242188,
+            "percent": 23.0
+          },
+          "timestamp": 1761968456.9467144
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.139015197753906,
+            "used_gb": 13.651409149169922,
+            "percent": 23.0
+          },
+          "timestamp": 1761968457.9581666
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1385383605957,
+            "used_gb": 13.651866912841797,
+            "percent": 23.0
+          },
+          "timestamp": 1761968458.8697257
+        }
+      ],
+      "timestamp": 1761968458.8698523,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "bulletproof_local_10sensor_10hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "local",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 290.77734375,
+      "peak_mb": 290.77734375,
+      "average_mb": 290.77734375,
+      "final_mb": 290.77734375,
+      "memory_increase_mb": 0.0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.140506744384766,
+            "used_gb": 13.649898529052734,
+            "percent": 23.0
+          },
+          "timestamp": 1761968459.9786983
+        },
+        {
+          "label": "01_verifier_init",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1400260925293,
+            "used_gb": 13.650379180908203,
+            "percent": 23.0
+          },
+          "timestamp": 1761968460.1036012
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1400260925293,
+            "used_gb": 13.650375366210938,
+            "percent": 23.0
+          },
+          "timestamp": 1761968461.2214613
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.14026641845703,
+            "used_gb": 13.650135040283203,
+            "percent": 23.0
+          },
+          "timestamp": 1761968462.2281582
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1402702331543,
+            "used_gb": 13.650135040283203,
+            "percent": 23.0
+          },
+          "timestamp": 1761968463.236504
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1402702331543,
+            "used_gb": 13.650135040283203,
+            "percent": 23.0
+          },
+          "timestamp": 1761968464.2436414
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.1402702331543,
+            "used_gb": 13.650123596191406,
+            "percent": 23.0
+          },
+          "timestamp": 1761968465.2498477
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.140647888183594,
+            "used_gb": 13.64974594116211,
+            "percent": 23.0
+          },
+          "timestamp": 1761968466.2583861
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.140647888183594,
+            "used_gb": 13.64974594116211,
+            "percent": 23.0
+          },
+          "timestamp": 1761968467.2686808
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.140647888183594,
+            "used_gb": 13.64974594116211,
+            "percent": 23.0
+          },
+          "timestamp": 1761968468.2772882
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.140647888183594,
+            "used_gb": 13.64974594116211,
+            "percent": 23.0
+          },
+          "timestamp": 1761968469.2853296
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 290.77734375,
+          "memory_increase_mb": 0.0,
+          "system_memory": {
+            "total_gb": 62.51702117919922,
+            "available_gb": 48.140647888183594,
+            "used_gb": 13.649738311767578,
+            "percent": 23.0
+          },
+          "timestamp": 1761968470.283873
+        }
+      ],
+      "timestamp": 1761968470.2839954,
+      "baseline_vms_mb": 0.0,
+      "peak_vms_mb": 0.0,
+      "memory_increase_vms_mb": 0.0,
+      "server_start_baseline_mb": 0.0,
+      "server_start_baseline_vms_mb": 0.0
+    },
+    {
+      "scenario": "bulletproof_network_1sensor_1hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "network",
+      "sensor_count": 1,
+      "frequency": 1,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "memory_increase_mb": 0,
+          "timestamp": 1761968471.3057
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968472.313143
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968473.3164337
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968474.3201349
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968475.323653
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968476.3272545
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968477.3307784
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968478.334468
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968479.3373218
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968480.3408763
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968481.3060913
+        }
+      ],
+      "timestamp": 1761968481.3062215,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "bulletproof_network_1sensor_2hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "network",
+      "sensor_count": 1,
+      "frequency": 2,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "memory_increase_mb": 0,
+          "timestamp": 1761968482.3287723
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968483.337052
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968484.343044
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968485.348427
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968486.3537068
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968487.3590522
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968488.3640568
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968489.3694627
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968490.375069
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968491.3805113
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968492.3304112
+        }
+      ],
+      "timestamp": 1761968492.3305497,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "bulletproof_network_1sensor_10hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "network",
+      "sensor_count": 1,
+      "frequency": 10,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "memory_increase_mb": 0,
+          "timestamp": 1761968493.3533225
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968494.3819797
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968495.406335
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968496.4306288
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968497.4555514
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968498.479247
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968499.5038877
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968500.5275152
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968501.5519094
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968502.5764017
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968503.394516
+        }
+      ],
+      "timestamp": 1761968503.3946946,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "bulletproof_network_10sensor_1hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "network",
+      "sensor_count": 10,
+      "frequency": 1,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "memory_increase_mb": 0,
+          "timestamp": 1761968504.417219
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968505.43259
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968506.4392774
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968507.446514
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968508.4537225
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968509.4606593
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968510.4665203
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968511.4735143
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968512.4803412
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968513.4867373
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968514.4215395
+        }
+      ],
+      "timestamp": 1761968514.4216487,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "bulletproof_network_10sensor_2hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "network",
+      "sensor_count": 10,
+      "frequency": 2,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "memory_increase_mb": 0,
+          "timestamp": 1761968515.4444466
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968516.4615185
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968517.471232
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968518.4813292
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968519.4917405
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968520.502282
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968521.512107
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968522.521878
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968523.532172
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968524.542416
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968525.4465628
+        }
+      ],
+      "timestamp": 1761968525.4466834,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    },
+    {
+      "scenario": "bulletproof_network_10sensor_10hz",
+      "algorithm": "bulletproof",
+      "experiment_type": "network",
+      "sensor_count": 10,
+      "frequency": 10,
+      "baseline_mb": 49.30078125,
+      "peak_mb": 49.30078125,
+      "average_mb": 49.30078125,
+      "final_mb": 49.30078125,
+      "memory_increase_mb": 0,
+      "measurements": [
+        {
+          "label": "00_start",
+          "process_memory_mb": 49.30078125,
+          "memory_increase_mb": 0,
+          "timestamp": 1761968526.469308
+        },
+        {
+          "label": "measurement_0",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968527.5449646
+        },
+        {
+          "label": "measurement_1",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968528.611031
+        },
+        {
+          "label": "measurement_2",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968529.678073
+        },
+        {
+          "label": "measurement_3",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968530.7481513
+        },
+        {
+          "label": "measurement_4",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968531.8190594
+        },
+        {
+          "label": "measurement_5",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968532.8865142
+        },
+        {
+          "label": "measurement_6",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968533.9545584
+        },
+        {
+          "label": "measurement_7",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968535.0238087
+        },
+        {
+          "label": "measurement_8",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968536.1197715
+        },
+        {
+          "label": "final",
+          "process_memory_mb": 49.30078125,
+          "process_memory_vms_mb": 65.95703125,
+          "memory_increase_mb": 0.0,
+          "memory_increase_vms_mb": 0.0,
+          "timestamp": 1761968536.541318
+        }
+      ],
+      "timestamp": 1761968536.5415032,
+      "baseline_vms_mb": 65.95703125,
+      "peak_vms_mb": 65.95703125,
+      "memory_increase_vms_mb": 0,
+      "server_start_baseline_mb": 49.30078125,
+      "server_start_baseline_vms_mb": 65.95703125
+    }
+  ],
+  "timestamp": 1761968542.4559271
+}
