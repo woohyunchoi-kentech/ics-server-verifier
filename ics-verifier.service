@@ -1,0 +1,51 @@
+[Unit]
+Description=ICS Server Verifier - Bulletproof & CKKS Cryptographic Verification Service
+Documentation=https://github.com/your-repo/ics-server-verifier
+After=network.target
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=woohyunchoi
+Group=woohyunchoi
+WorkingDirectory=/home/woohyunchoi/ics-server-verifier
+
+# Environment variables
+Environment="BULLETPROOF_DEV_MODE=false"
+Environment="VERIFY_MATH=true"
+Environment="BP_DOMAIN=ICS_BULLETPROOF_VERIFIER_v1"
+Environment="PYTHONUNBUFFERED=1"
+Environment="LOG_LEVEL=INFO"
+
+# Main command - uvicorn with production settings
+ExecStart=/usr/bin/python3 -m uvicorn api.app:app --host 0.0.0.0 --port 8085 --workers 4 --log-level info
+
+# Restart policy
+Restart=always
+RestartSec=5
+TimeoutStartSec=60
+TimeoutStopSec=30
+
+# Resource limits
+LimitNOFILE=65536
+LimitNPROC=4096
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=ics-verifier
+
+# Security hardening
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/woohyunchoi/ics-server-verifier/logs /home/woohyunchoi/ics-server-verifier/data /tmp
+PrivateTmp=yes
+ProtectControlGroups=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+RestrictRealtime=yes
+
+[Install]
+WantedBy=multi-user.target

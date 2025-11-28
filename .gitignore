@@ -70,3 +70,14 @@ htmlcov/
 
 # Documentation builds
 docs/_build/
+
+# Sensor data (generated)
+data/sensor_data/
+
+# Golden vectors
+golden/
+
+# Log files
+logs/*.log
+logs/*.json
+
